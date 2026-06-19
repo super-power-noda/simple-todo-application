@@ -15,8 +15,10 @@ let tasks = [{ title: "お洗濯", isDone: false }];
 function addTask(title) {
   const task = { isDone: false };
 
-  // やることのタイトルを設定(このままだと、すべてのタイトルがHello Worldになってしまう！)
-  task.title = "Hello World";
+  student2
+    // やることのタイトルを設定(このままだと、すべてのタイトルがHello Worldになってしまう！)
+    task.title = title
+main
 
   // 以降は無視して良い
   tasks.push(task);
